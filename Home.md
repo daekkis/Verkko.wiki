@@ -52,7 +52,7 @@ Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on b
 00000000 | 00 | 0
 
 Binääriluvut ovat 2:n potensseja, esim. `1011 0011` luetaan oikealta vasemmalle:
-1 x 2<sup>0</sup> + 1 x 2<sup>1</sup> + 0 x 2<sup>2</sup> + 0 x 2<sup>3</sup> + 1 x 2<sup>4</sup> + 1 x 2<sup>5</sup> + 0 x 2<sup>6</sup> + 1 x 2<sup>7</sup> = 1 + 2 + 0 + 16 + 32 + 128 = 179
+1 x 2<sup>0</sup> + 1 x 2<sup>1</sup> + 0 x 2<sup>2</sup> + 0 x 2<sup>3</sup> + 1 x 2<sup>4</sup> + 1 x 2<sup>5</sup> + 0 x 2<sup>6</sup> + 1 x 2<sup>7</sup> = 1 + 2 + 0 + 0 + 16 + 32 + 0 + 128 = 179
 
 Osoite tai peite | 1. oktetti | 2. oktetti | 3. oktetti | 4. oktetti
 |---|---|---|---|---|
@@ -68,3 +68,6 @@ Alunperin IP-osoitteiden yhteydessä ei käytetty maskeja lainkaan (Class based 
 
 | Luokka | Mistä - Mihin | Konemäärä / Verkko |
 |---|---|---|
+A | 1.0.0.0 - 127.255.255.255 | 16 miljoona
+B | 128.0.0.0 - 171.255.255.255 | 65 536
+C | 172.0.0.0 - 191.255.255.255 | 
