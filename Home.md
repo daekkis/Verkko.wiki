@@ -12,4 +12,4 @@ Nykyaikaisissa koti- ja yritysverkoissa työasemat saavat tarvitsemansa asetukse
 * Lähimmän reittitimen IP-osoite eli ns. oletusyhdyskäytävä (Default Gateway)
 * Internet-nimipalvelinten (Domain Name Service, DNS) IP-osoitteet
 
-Asetuksissa voi olla myös runsaasti muita koneen toimintaan vaikuttavia asetuksia, mutta yleensä edellä luetellut asetukset riittävät. Nykyisin on käytössä rinnakkain IPv4 ja IPv6 osoitteet. Palvelin voi jakaa molempia tai useimmin ainostaan IPv4 osoitteita.
+Asetuksissa voi olla myös runsaasti muita koneen toimintaan vaikuttavia asetuksia, mutta yleensä edellä luetellut asetukset riittävät. Nykyisin on käytössä rinnakkain IPv4 ja IPv6 osoitteet. Palvelin voi jakaa molempia tai useimmin ainostaan IPv4 osoitteita. 
