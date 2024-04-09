@@ -52,3 +52,4 @@ Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on b
 00000000 | 00 | 0
 
 Binääriluvut ovat 2:n potensseja, esim. `1011 0011` luetaan oikealta vasemmalle:
+1 x 20 + 1 x 21 + 0 x 22 + 0 x 23 + 1 x 24 + 1 x 25 + 0 x 26 1 x 27 = 1 + 2 + 0 + 16 + 32 + 128 = 179
