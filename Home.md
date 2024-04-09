@@ -42,3 +42,10 @@ Esim. Halutaan muodostaa yhteys tietokantapalvelimeen `sql1.starasoft.intra`:
 6. Työasema lähettää viestin tähän osoitteeseen, jonka lähiverkon kytkin välittää oikeaan kaapeliin.
 
 
+### Oktetti
+Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on binaarimuotoinen esitys, mutta koska luvuista tulee pitkiä, käytetään lyhyempiä muotoja eli kymmenjärjestelmän (desimaali) tai 16-järjestelmän lukuja (heksadesimaali)
+
+| Binääri | Heksadesimaali | Desimaali |
+|---|---|
+
+
