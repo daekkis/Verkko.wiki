@@ -44,6 +44,18 @@ Esim. Halutaan muodostaa yhteys tietokantapalvelimeen `sql1.starasoft.intra`:
 5. Työasema tallentaa tämän tiedon omaan ARP-välimuistiinsa (Windows-koneessa 4min. ajaksi).
 6. Työasema lähettää viestin tähän osoitteeseen, jonka lähiverkon kytkin välittää oikeaan kaapeliin.
 
+### Reititys -koneet eri verkoissa
+
+Silloin kun palvelin ja työasema sijaitsevat eri verkoissa liikenne menee perille loogisten eli IP-osoitteiden perusteella. Myös MAC-osoite tarvitaan, mutta nyt selvitetään lähimmän reitittimen (Next Hop Router) MAC-osoite. Esim. halutaan lukea iltalehden uutiset:
+
+1. Haetaan DNS-palvelimelta www.iltalehti.fi:n IP-osoite `13.33.243.70`
+2. Otetaan oma IP-osoite `192.168.253.50` ja maski `/24`, joista saadaan verkon osoitteeksi `192.168.253.0`
+3. Yhdistetään oma maski iltalehden IP-osoitteeseen jolloin saadaan verkon osoitteeksi `13.33.243.0`
+4. Koska verkko-osat eivät ole samoja, liikenne pitää mennä reitittimen kautta
+5. Haetaan omista IP-asetuksista reitittimen (oletusyhdyskäytävä, default gateway) IP-osoite, joka on `192.168.253.1`
+6. Kysytään ARP-kyselyllä, mitä MAC-osoitetta reitin `192.168.253.1` käyttää.
+7. Tallenetaan vastaus `c8-cb-b8-de-6b-00` ARP-välimuistiin.
+8. Lähetetään viesti reitittimen MAC-osoitteeseen
 
 ### Oktetit ja maskit
 
