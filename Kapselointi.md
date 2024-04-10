@@ -8,7 +8,7 @@ alunperin standardiksi, mutta käytännössä se on viitekehys toimintojen
 kuvaamiseen. OSI-malli koostuu 7 kerroksesta, joista kukin hoitaa yhden 
 tehtävän. TCP/IP ei ole mallin mukainen, mutta useimmissa dokumenteissa 
 viitataan vastaaviin OSI-kerrosten numeroihin, jolloin niiden 
-summittaisesta osaamisesta on hyötyä.</p>
+summittaisesta osaamisesta on hyötyä.
 
 Numero | Englanti | Suomi | Tehtävät | Laite
 -- | -- | -- | -- | --
