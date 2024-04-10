@@ -1,8 +1,9 @@
 # Verkkomallit
 Tietoliikenteessä käytettään useita erilaisia standardeja määrittelemään sitä, missä muodossa dataa pitää lähettää ja vastaanottaa. Kansainvälisellä standardointijärejestö ISO:lla (International Standardisation Organisation) on ns. viitemalli (reference model), johon viitataan kun halutaan kuvata verkkojen ja ohjelmistojen toimintaa. Perustavoitteena on modulaarinen rakenne, jossa sovelluksen eri osat hoitavat tarkasti rajattuja toimintoja puuttumatta toisen osan toimintoihin. Menetelmästä käytetään nimitystä **kapselointi** (encapsulation).
 
-ISO:n
-OSI-malli (Open Systems Interconnection Reference Model) suunniteltiin 
+
+## OSI-malli
+ISO:n OSI-malli (Open Systems Interconnection Reference Model) suunniteltiin 
 alunperin standardiksi, mutta käytännössä se on viitekehys toimintojen 
 kuvaamiseen. OSI-malli koostuu 7 kerroksesta, joista kukin hoitaa yhden 
 tehtävän. TCP/IP ei ole mallin mukainen, mutta useimmissa dokumenteissa 
