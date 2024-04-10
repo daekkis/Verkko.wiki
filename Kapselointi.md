@@ -11,7 +11,7 @@ viitataan vastaaviin OSI-kerrosten numeroihin, jolloin niiden
 summittaisesta osaamisesta on hyötyä.
 
 Numero | Englanti | Suomi | Tehtävät | Laite
--- | -- | -- | -- | --
+|---|---|---|---|---|
 7 | Application | Sovellus | Varsinaiset ohjelmiston toiminnot | Tietokone
 6 | Presentation | Esitystapa | Koodijärjestelmät, pakkaus ja salaus | Tietokone
 5 | Session | Istunto | Kirjautuminen ja käyttäjähallinta | Tietokone
