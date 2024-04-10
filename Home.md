@@ -93,4 +93,8 @@ Yksityisistä IP-osoitteista ei voi liikennöidä suoraan internettiin. Yksityin
 
 TCP/IP-verkossa työasema muodostaa yhteyden palvelimeen IP-osoitteen ja palvelinsovelluksen käyttämän vakioidun porttinumeron perusteella. Esim. HTTP-protokolla käyttää TCP-porttia 80, SQL Server TCP-porttia 1433 ja PostgreSQL TCP-porttia 5432.
 
+![kuva](https://github.com/daekkis/Verkko/assets/156065221/756d6486-a221-4fb9-99c2-1cec30f969b3)
+
+
+
 
