@@ -112,4 +112,10 @@ TCP/IP-verkossa työasema muodostaa yhteyden palvelimeen IP-osoitteen ja palveli
 
 Kun työasema haluaa muodostaa yhteyden palvelimeen sen pitää tietää etukäteen, mitä porttia palvelin sovellus käyttää (kuuntelee, listen) ja selvittää DNS-palvelimen kautta palvelimen IP-osoite. IP-osoite ja porttinumero yhdessä käytettävän kuljetustason protokollan kanssa muodostavat ns. socketin. Microsoft SQL Server:n tapauksessa kuljetustason protokollana on TCP (Transmission Control Protocol) ja porttinumerona oletuksena 1433. Yhteyden muodostuksen yhteydessä työasema kertoo oman sockettinsa tietot: IP-osoitteen ja porttinumeron. Työaseman porttinumerot ovat dynaamisia. Porttinumeroksi ilmoitetaan jokin käyttämätön portti (>1024). Tästä palvelin tietää mihin IP-osoitteeseen ja TCP-porttiin vastaukset pitää lähettää.
 
-# NAPT-palvelu
+#NAPT-palvelu Pienyrityksellä ja kotikäyttäjällä on yleensä vain yksi julkinen IP-osoite reitittimen internet-liitynnässä (WAN interface) ja tietokoneet käyttävät yksityisiä IP-osoitteita. Liikenteen mahdollistamiseksi yksityinen IP-osoite pitää muuttaa julkiseksi ja internetistä tulevien paluupakettien osalta julkinen osoite takaisin yksityiseksi. Seuraava taulukko havainnollistaa asiaa. Luokan 253 koneet muodostaa yhteyden Rasekon web-palvelimeen. Rasekon NAT-palvelimen käyttämä julkinen IP-osoite on 62.183.143.129.
+
+Taulukon kirjanpidon avulla paluupaketit saadaan ohjattua oikeisiin sisäverkon yksityisiin osoitteisiin.
+
+Tärkeimmät internetin ja sisäverkkojen palvelimet käyttävät TCP-protokollaa, joka on luotettava ns. yhteydellinen protokolla. Jotkut yksikertaiset palvelut, kuten DNS käyttävät kevyempää yhteydetöntä UDP-protkollaa (User Datagram Protocol), joka on tarkoitettu lyhyiden viestien lähettämiseen. Myös UDP:ssa on käytettävissä 65 000 porttia.
+
+⚠️ Kaikki IP-sovellukset eivät käytä lainkaan porttinumeroita. Esim. PING (Packet Internet Gropher) perustuu ICMP-protokollaan (Internet Control Message Protocol), josta porttinumerot puuttuvat. Esim. jos kotona pingaa yhdeltä koneelta vaikkapa Rasekon web-palvelinta, vastaukset tulevat takaisin oikealle koneelle. Jos toinen kone pingaa samaa konetta, vastaukset lähetetään NAPT-palvelimesta takaisin ensimmäiselle pingaajalle. Pahimmassa tapauksessa ensimmäisen koneen palomuuri reagoi tähän estämällä PING-liikenteen.
