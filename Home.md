@@ -30,7 +30,10 @@ Internetissä tietokoneiden nimet ovat hierarkkisia. Täydellisesti muodostettu 
 Suuremmissa organisaatiossa saattaa olla useita reitittimien erottamia lähiverkkoja, joissa käytetään **NetBIOS** -nimiä. Ne ovat ei-hierarkkisia konenimiä. Tyypillinen esimerkki voisi olla SQL Server -tietokantapalvelimen instanssinimi `\\SERVER1\SQLEXPRESS`. Nimiä vastaavia IP-osoitteita voi tallennetaan **Windows Internet Name Services** -palvelimelle. Jos sellainen on käytössä, DHCP-palvelin kertoon osoitteen työasemille.
 
 ## Reititys
-Koneen paikallisessa lähiverkossa käymä liikenne perustuu fyysisiin osoitteisiin eli ns. MAC-osoitteisiin (Media Access Control). Kun työasema haluaa muodostaa yhdeyden palvelimeen selvitetään ensin, mitä IP-osoitetta palvelin käyttää. Yleensä tieto saadaan DNS-palvelimelta. Seuraavaksi selvitetään kuuluvatko työasema ja palvelin samaan lähiverkkoon. Se tehdään vertaamalla omaa IP-osoitetta ja maskia palvelimen IP-osoitteeseen. Jos verkko-osat molemmissa osoitteissa ovat samat, molemmat koneet kuuluvat samaan lähiverkkoon ja ne voivat keskustella suoraan keskenään.
+Koneen paikallisessa lähiverkossa käymä liikenne perustuu fyysisiin osoitteisiin eli ns. MAC-osoitteisiin (Media Access Control). Kun työasema haluaa muodostaa yhdeyden palvelimeen selvitetään ensin, mitä IP-osoitetta palvelin käyttää. Yleensä tieto saadaan DNS-palvelimelta. 
+
+### Reititys -koneet samassa verkossa
+Seuraavaksi selvitetään kuuluvatko työasema ja palvelin samaan lähiverkkoon. Se tehdään vertaamalla omaa IP-osoitetta ja maskia palvelimen IP-osoitteeseen. Jos verkko-osat molemmissa osoitteissa ovat samat, molemmat koneet kuuluvat samaan lähiverkkoon ja ne voivat keskustella suoraan keskenään.
 
 Esim. Halutaan muodostaa yhteys tietokantapalvelimeen `sql1.starasoft.intra`:
 
